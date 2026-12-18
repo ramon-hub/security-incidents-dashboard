@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:24+00:00",
+ "updated": "2026-12-18T20:31+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,32 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "8e65929329f3",
+   "date": "2026-12-18T20:12+00:00",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Energy & utilities"
+   ],
+   "regions": [
+    {
+     "code": "PL",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales"
+    }
+   ]
+  },
   {
    "id": "92642746f4c0",
    "date": "2026-12-18T15:22+00:00",
