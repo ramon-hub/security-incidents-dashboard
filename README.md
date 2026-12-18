@@ -1,8 +1,8 @@
 # Security incidents in the news
 
-A dashboard of cyber incidents reported in the news, merged across sources and tagged by type, sector and region. It updates itself every 6 hours with GitHub Actions and is published with GitHub Pages.
+A dashboard of cyber incidents reported in the news, merged across sources and tagged by type, sector and region. It updates itself every hour with GitHub Actions and is published with GitHub Pages.
 
-**Live page:** https://ramon-hub.github.io/security-incidents-dashboard/
+**Live page:** https://newbreaches.com/
 
 ## Files
 
@@ -11,7 +11,7 @@ A dashboard of cyber incidents reported in the news, merged across sources and t
 | `incidents.html` | The dashboard. It reads `data/incidents.json`; opened as a local file it shows the last saved snapshot. |
 | `data/incidents.json` | The data, plus the settings: `sources` (feeds to read) and `keep_days` (default 120). |
 | `scripts/update_incidents.py` | Reads the news RSS feeds, keeps incident headlines, merges the same story across sources, tags it, and writes `data/incidents.json`. Standard library only. |
-| `.github/workflows/update-incidents.yml` | Runs the script every 6 hours, commits new incidents and deploys the page. |
+| `.github/workflows/update-incidents.yml` | Runs the script every hour, commits new incidents and deploys the page. |
 
 ## Sources and settings
 
