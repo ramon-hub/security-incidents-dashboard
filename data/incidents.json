@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:31+00:00",
+ "updated": "2026-12-19T00:31+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,27 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "f2bf7c7ca86f",
+   "date": "2026-12-18T22:41+00:00",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "org": "Quest Diagnostics",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients"
+    }
+   ]
+  },
   {
    "id": "8e65929329f3",
    "date": "2026-12-18T20:12+00:00",
