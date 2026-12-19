@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:31+00:00",
+ "updated": "2026-12-19T17:09+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,33 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "dd53c142f6d7",
+   "date": "2026-12-19T15:17+00:00",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "org": "Konami",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Retail",
+    "Gaming & media"
+   ],
+   "regions": [
+    {
+     "code": "JP",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+    }
+   ]
+  },
   {
    "id": "f2bf7c7ca86f",
    "date": "2026-12-18T22:41+00:00",
