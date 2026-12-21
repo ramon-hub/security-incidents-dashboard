@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:09+00:00",
+ "updated": "2026-12-21T15:24+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -26,6 +26,229 @@
  "failed_sources": [],
  "items": [
   {
+   "id": "4607a28f0db9",
+   "date": "2026-12-21T13:15+00:00",
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Transport & logistics",
+    "Telecom"
+   ],
+   "regions": [
+    {
+     "code": "EU",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+     "title": "Rail operator Eurostar discloses data breach involving third-party software provider"
+    }
+   ]
+  },
+  {
+   "id": "2540738b9c14",
+   "date": "2026-12-21T13:09+00:00",
+   "title": "Cadeaukaarten als gevolg van hack pas in 2027 weer te gebruiken",
+   "url": "https://www.security.nl/posting/966847/Cadeaukaarten+als+gevolg+van+hack+pas+in+2027+weer+te+gebruiken?channel=rss",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/966847/Cadeaukaarten+als+gevolg+van+hack+pas+in+2027+weer+te+gebruiken?channel=rss",
+     "title": "Cadeaukaarten als gevolg van hack pas in 2027 weer te gebruiken"
+    }
+   ]
+  },
+  {
+   "id": "fc6d92de1dd5",
+   "date": "2026-12-21T12:56+00:00",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "org": "Nestlé",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "CH",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+     "title": "Nestlé data breach exposed information of 1 million accounts"
+    }
+   ]
+  },
+  {
+   "id": "3be4202b51c6",
+   "date": "2026-12-21T11:38+00:00",
+   "title": "European railway operator Eurostar discloses data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Transport & logistics"
+   ],
+   "regions": [
+    {
+     "code": "EU",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+     "title": "European railway operator Eurostar discloses data breach"
+    }
+   ]
+  },
+  {
+   "id": "4ce86ff39466",
+   "date": "2026-12-21T10:40+00:00",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "org": "Tax Agency",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "UK",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+     "title": "British Tax Agency Data Breach Impacts 8.5 Million"
+    }
+   ]
+  },
+  {
+   "id": "87a8c49ee22c",
+   "date": "2026-12-21T09:50+00:00",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "org": "Guitar Center",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+     "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People"
+    }
+   ]
+  },
+  {
+   "id": "d18b7b285dc5",
+   "date": "2026-12-21T08:49+00:00",
+   "title": "Eurostar meldt datalek met persoonsgegevens van reizigers",
+   "url": "https://www.security.nl/posting/966791/Eurostar+meldt+datalek+met+persoonsgegevens+van+reizigers?channel=rss",
+   "org": "Eurostar",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/966791/Eurostar+meldt+datalek+met+persoonsgegevens+van+reizigers?channel=rss",
+     "title": "Eurostar meldt datalek met persoonsgegevens van reizigers"
+    }
+   ]
+  },
+  {
+   "id": "41c31c32c909",
+   "date": "2026-12-21T08:14+00:00",
+   "title": "Belgische bank Argenta haalt website offline wegens cyberaanval",
+   "url": "https://www.security.nl/posting/966786/Belgische+bank+Argenta+haalt+website+offline+wegens+cyberaanval?channel=rss",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "BE",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/966786/Belgische+bank+Argenta+haalt+website+offline+wegens+cyberaanval?channel=rss",
+     "title": "Belgische bank Argenta haalt website offline wegens cyberaanval"
+    }
+   ]
+  },
+  {
+   "id": "f22b26f96187",
+   "date": "2026-12-21T07:27+00:00",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    },
+    {
+     "code": "KR",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+     "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist"
+    }
+   ]
+  },
+  {
    "id": "dd53c142f6d7",
    "date": "2026-12-19T15:17+00:00",
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
@@ -49,6 +272,11 @@
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+     "title": "Konami Data Breach May Affect 2.2 Million Records"
     }
    ]
   },
@@ -62,7 +290,8 @@
     "Data breach"
    ],
    "sectors": [
-    "Healthcare"
+    "Healthcare",
+    "Financial services"
    ],
    "regions": [],
    "sources": [
@@ -70,6 +299,11 @@
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+     "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People"
     }
    ]
   },
