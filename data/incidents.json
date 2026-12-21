@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:24+00:00",
+ "updated": "2026-12-21T16:13+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,27 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "cee293d629be",
+   "date": "2026-12-21T15:26+00:00",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "org": "Coinbase",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+     "title": "Coinbase data breach exposes customer KYC verification information"
+    }
+   ]
+  },
   {
    "id": "4607a28f0db9",
    "date": "2026-12-21T13:15+00:00",
@@ -287,7 +308,8 @@
    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
    "org": "Quest Diagnostics",
    "types": [
-    "Data breach"
+    "Data breach",
+    "Cyberattack"
    ],
    "sectors": [
     "Healthcare",
@@ -304,6 +326,11 @@
      "name": "SecurityWeek",
      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/quest-cyberattack-data-sec",
+     "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people"
     }
    ]
   },
