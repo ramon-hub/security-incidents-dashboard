@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:13+00:00",
+ "updated": "2026-12-21T23:02+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -26,6 +26,51 @@
  "failed_sources": [],
  "items": [
   {
+   "id": "3b27e6fce4fe",
+   "date": "2026-12-21T23:00+00:00",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "org": "Yazio",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+     "title": "Yazio data breach exposes personal data of 26.5 million users"
+    }
+   ]
+  },
+  {
+   "id": "dfc95b7439e7",
+   "date": "2026-12-21T18:53+00:00",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "org": "Ivanti",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [
+    {
+     "code": "UK",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365"
+    }
+   ]
+  },
+  {
    "id": "cee293d629be",
    "date": "2026-12-21T15:26+00:00",
    "title": "Coinbase data breach exposes customer KYC verification information",
@@ -43,6 +88,11 @@
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
      "title": "Coinbase data breach exposes customer KYC verification information"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+     "title": "Coinbase discloses vendor data breach exposing KYC verification info"
     }
    ]
   },
