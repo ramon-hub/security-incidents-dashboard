@@ -4,10 +4,16 @@ A dashboard of cyber incidents reported in the news, merged across sources and t
 
 **Live page:** https://newbreaches.com/
 
+## On your iPhone
+
+- **As an app:** open https://newbreaches.com in Safari, tap Share, then **Add to Home Screen**. It gets the New Breaches icon and opens full screen.
+- **As a widget:** a Claude home screen widget shows the 7-day count and the newest headlines from `data/incidents.json`, refreshed about every hour. Each headline opens its article.
+
 ## Files
 
 | File | What it does |
 | --- | --- |
+| `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` | App name and icons for Add to Home Screen. |
 | `incidents.html` | The dashboard. It reads `data/incidents.json`; opened as a local file it shows the last saved snapshot. |
 | `data/incidents.json` | The data, plus the settings: `sources` (feeds to read) and `keep_days` (default 120). |
 | `scripts/update_incidents.py` | Reads the news RSS feeds, keeps incident headlines, merges the same story across sources, tags it, and writes `data/incidents.json`. Standard library only. |
