@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:02+00:00",
+ "updated": "2026-12-22T11:38+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -23,8 +23,85 @@
    "url": "https://www.security.nl/rss/headlines.xml"
   }
  ],
- "failed_sources": [],
+ "failed_sources": [
+  "The Record"
+ ],
  "items": [
+  {
+   "id": "02ea3449ce6d",
+   "date": "2026-12-22T11:01+00:00",
+   "title": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek",
+   "url": "https://www.security.nl/posting/967004/Schotse+gezondheidsdienst+krijgt+boete+voor+zeer+gevoelig+datalek?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "UK",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967004/Schotse+gezondheidsdienst+krijgt+boete+voor+zeer+gevoelig+datalek?channel=rss",
+     "title": "Schotse gezondheidsdienst krijgt boete voor zeer gevoelig datalek"
+    }
+   ]
+  },
+  {
+   "id": "03beff685cde",
+   "date": "2026-12-22T09:44+00:00",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+     "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "d036d4c5678e",
+   "date": "2026-12-22T09:01+00:00",
+   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "FR",
+     "group": "Europe"
+    },
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+     "title": "US charges ShinyHunters members of operating BreachForums hacker forum"
+    }
+   ]
+  },
   {
    "id": "3b27e6fce4fe",
    "date": "2026-12-21T23:00+00:00",
@@ -51,10 +128,12 @@
    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
    "org": "Ivanti",
    "types": [
-    "Data breach"
+    "Data breach",
+    "Cyberattack"
    ],
    "sectors": [
-    "Technology"
+    "Technology",
+    "Energy & utilities"
    ],
    "regions": [
     {
@@ -67,6 +146,11 @@
      "name": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
     }
    ]
   },
@@ -93,6 +177,11 @@
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
      "title": "Coinbase discloses vendor data breach exposing KYC verification info"
+    },
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/966983/Coinbase+meldt+datalek+met+identiteitsbewijzen+van+gebruikers?channel=rss",
+     "title": "Coinbase meldt datalek met identiteitsbewijzen van gebruikers"
     }
    ]
   },
