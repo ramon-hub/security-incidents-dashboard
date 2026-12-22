@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:38+00:00",
+ "updated": "2026-12-22T19:20+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -23,10 +23,218 @@
    "url": "https://www.security.nl/rss/headlines.xml"
   }
  ],
- "failed_sources": [
-  "The Record"
- ],
+ "failed_sources": [],
  "items": [
+  {
+   "id": "b0131a4859cc",
+   "date": "2026-12-22T17:42+00:00",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Retail"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes"
+    }
+   ]
+  },
+  {
+   "id": "3e9c6ee4d100",
+   "date": "2026-12-22T17:39+00:00",
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "url": "https://therecord.media/uk-labor-party-data-breach",
+   "org": "Labour Party",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "UK",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/uk-labor-party-data-breach",
+     "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident"
+    }
+   ]
+  },
+  {
+   "id": "b40b89471608",
+   "date": "2026-12-22T16:32+00:00",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials"
+    }
+   ]
+  },
+  {
+   "id": "cd20216b17a8",
+   "date": "2026-12-22T15:36+00:00",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "org": "",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Financial services",
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+     "title": "USPS confirms cyberattack after 'The Cabal' claims data theft"
+    }
+   ]
+  },
+  {
+   "id": "e492fc310c7c",
+   "date": "2026-12-22T15:30+00:00",
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "org": "USPS",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+     "title": "USPS says it contained cyberattack after finding suspicious activity on servers"
+    }
+   ]
+  },
+  {
+   "id": "57db85a035fa",
+   "date": "2026-12-22T14:15+00:00",
+   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+   "org": "Suspected",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Healthcare",
+    "Retail"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+     "title": "Suspected cyberattack disrupts major Russian pharmacy chains"
+    }
+   ]
+  },
+  {
+   "id": "d9ba1ab2b770",
+   "date": "2026-12-22T13:33+00:00",
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "org": "Australia",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Public sector",
+    "Retail"
+   ],
+   "regions": [
+    {
+     "code": "AU",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+     "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks"
+    }
+   ]
+  },
+  {
+   "id": "fa2ba818e09e",
+   "date": "2026-12-22T12:26+00:00",
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+     "title": "1 Million Email Addresses Exposed in Nestle Data Breach"
+    }
+   ]
+  },
+  {
+   "id": "83ae15a09ba9",
+   "date": "2026-12-22T12:18+00:00",
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Healthcare",
+    "Technology"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+     "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners"
+    }
+   ]
+  },
   {
    "id": "02ea3449ce6d",
    "date": "2026-12-22T11:01+00:00",
