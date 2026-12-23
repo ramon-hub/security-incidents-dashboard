@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:30+00:00",
+ "updated": "2026-12-23T14:58+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,396 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "8601db45fcda",
+   "date": "2026-12-23T14:33+00:00",
+   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Financial services",
+    "Technology"
+   ],
+   "regions": [
+    {
+     "code": "FR",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+     "title": "Hackers test bank accounts after cyberattack on French accounting software firm"
+    }
+   ]
+  },
+  {
+   "id": "b818d4dd1419",
+   "date": "2026-12-23T13:54+00:00",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Gaming & media"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+     "title": "Game marketplace itch.io discloses data breach affecting early users"
+    }
+   ]
+  },
+  {
+   "id": "456e2d48dd87",
+   "date": "2026-12-23T12:15+00:00",
+   "title": "AT&T schikt zaak over twee grote datalekken voor 59 miljoen dollar",
+   "url": "https://www.security.nl/posting/967219/AT%26T+schikt+zaak+over+twee+grote+datalekken+voor+59+miljoen+dollar?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967219/AT%26T+schikt+zaak+over+twee+grote+datalekken+voor+59+miljoen+dollar?channel=rss",
+     "title": "AT&T schikt zaak over twee grote datalekken voor 59 miljoen dollar"
+    }
+   ]
+  },
+  {
+   "id": "f8548b41fbc0",
+   "date": "2026-12-23T12:09+00:00",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "org": "Redis",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+     "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach"
+    }
+   ]
+  },
+  {
+   "id": "9b0c765aee62",
+   "date": "2026-12-23T11:49+00:00",
+   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "org": "Vendor",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+     "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk"
+    }
+   ]
+  },
+  {
+   "id": "519f96845a14",
+   "date": "2026-12-23T11:41+00:00",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Retail",
+    "Gaming & media"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+     "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets"
+    }
+   ]
+  },
+  {
+   "id": "e4b39a073ba6",
+   "date": "2026-12-23T11:15+00:00",
+   "title": "Britse toezichthouder: teveel datalekken door ontbreken basismaatregelen",
+   "url": "https://www.security.nl/posting/967208/Britse+toezichthouder%3A+teveel+datalekken+door+ontbreken+basismaatregelen?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "UK",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967208/Britse+toezichthouder%3A+teveel+datalekken+door+ontbreken+basismaatregelen?channel=rss",
+     "title": "Britse toezichthouder: teveel datalekken door ontbreken basismaatregelen"
+    }
+   ]
+  },
+  {
+   "id": "791ad80293ad",
+   "date": "2026-12-23T10:43+00:00",
+   "title": "ID-kaartgegevens 292.000 mensen gestolen bij hack postbedrijf Bpost",
+   "url": "https://www.security.nl/posting/967193/ID-kaartgegevens+292_000+mensen+gestolen+bij+hack+postbedrijf+Bpost?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "BE",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967193/ID-kaartgegevens+292_000+mensen+gestolen+bij+hack+postbedrijf+Bpost?channel=rss",
+     "title": "ID-kaartgegevens 292.000 mensen gestolen bij hack postbedrijf Bpost"
+    }
+   ]
+  },
+  {
+   "id": "6a2f2ad436db",
+   "date": "2026-12-23T10:40+00:00",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+     "title": "Financial services giant Voya discloses data breach affecting advisors"
+    }
+   ]
+  },
+  {
+   "id": "50cecd682190",
+   "date": "2026-12-23T10:15+00:00",
+   "title": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'",
+   "url": "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27?channel=rss",
+   "org": "Roompot",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27?channel=rss",
+     "title": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'"
+    }
+   ]
+  },
+  {
+   "id": "739b865856f6",
+   "date": "2026-12-23T10:04+00:00",
+   "title": "Microsoft waarschuwt voor hack van Ivanti-platform: 'Mailboxen doorzocht'",
+   "url": "https://www.security.nl/posting/967180/Microsoft+waarschuwt+voor+hack+van+Ivanti-platform%3A+%27Mailboxen+doorzocht%27?channel=rss",
+   "org": "Microsoft",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967180/Microsoft+waarschuwt+voor+hack+van+Ivanti-platform%3A+%27Mailboxen+doorzocht%27?channel=rss",
+     "title": "Microsoft waarschuwt voor hack van Ivanti-platform: 'Mailboxen doorzocht'"
+    }
+   ]
+  },
+  {
+   "id": "a6a7ee3ff325",
+   "date": "2026-12-23T10:00+00:00",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+     "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins"
+    }
+   ]
+  },
+  {
+   "id": "00e330a8dc9f",
+   "date": "2026-12-23T09:15+00:00",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "org": "Voya Financial",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+     "title": "Voya Financial Discloses Data Breach Impacting Thousands"
+    }
+   ]
+  },
+  {
+   "id": "54a95f1cc2a1",
+   "date": "2026-12-23T09:13+00:00",
+   "title": "Japans drankenconcern Suntory staakt leveringen door cyberaanval",
+   "url": "https://www.security.nl/posting/967162/Japans+drankenconcern+Suntory+staakt+leveringen+door+cyberaanval?channel=rss",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "JP",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967162/Japans+drankenconcern+Suntory+staakt+leveringen+door+cyberaanval?channel=rss",
+     "title": "Japans drankenconcern Suntory staakt leveringen door cyberaanval"
+    }
+   ]
+  },
+  {
+   "id": "95eac6bad161",
+   "date": "2026-12-23T08:57+00:00",
+   "title": "ECB verwacht als gevolg van cyberaanvallen meer bankstoringen",
+   "url": "https://www.security.nl/posting/967157/ECB+verwacht+als+gevolg+van+cyberaanvallen+meer+bankstoringen?channel=rss",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "EU",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967157/ECB+verwacht+als+gevolg+van+cyberaanvallen+meer+bankstoringen?channel=rss",
+     "title": "ECB verwacht als gevolg van cyberaanvallen meer bankstoringen"
+    }
+   ]
+  },
+  {
+   "id": "3645aa37409d",
+   "date": "2026-12-23T08:30+00:00",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "IL",
+     "group": "Middle East & Africa"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+     "title": "Man pleads guilty to laundering crypto stolen in $190 million heist"
+    }
+   ]
+  },
+  {
+   "id": "d99de7097230",
+   "date": "2026-12-23T08:06+00:00",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+     "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created"
+    }
+   ]
+  },
   {
    "id": "51f151ad4a65",
    "date": "2026-12-22T22:32+00:00",
