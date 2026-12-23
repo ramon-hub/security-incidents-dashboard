@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:58+00:00",
+ "updated": "2026-12-23T20:42+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,121 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "0754c253199f",
+   "date": "2026-12-23T20:00+00:00",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "org": "",
+   "types": [
+    "Ransomware"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+     "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies"
+    }
+   ]
+  },
+  {
+   "id": "c14f20ea4642",
+   "date": "2026-12-23T18:33+00:00",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+     "title": "W3C resets all account passwords after hackers breach its systems"
+    }
+   ]
+  },
+  {
+   "id": "eddce57f8f85",
+   "date": "2026-12-23T17:40+00:00",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "org": "",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+     "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards"
+    }
+   ]
+  },
+  {
+   "id": "8c199f247f37",
+   "date": "2026-12-23T16:50+00:00",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services",
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+     "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords"
+    }
+   ]
+  },
+  {
+   "id": "e893e1ee6018",
+   "date": "2026-12-23T16:30+00:00",
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "UK",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+     "title": "Fidelity becomes latest UK investment platform to report data breach"
+    }
+   ]
+  },
   {
    "id": "8601db45fcda",
    "date": "2026-12-23T14:33+00:00",
