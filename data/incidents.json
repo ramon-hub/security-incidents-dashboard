@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:20+00:00",
+ "updated": "2026-12-23T00:30+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,59 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "51f151ad4a65",
+   "date": "2026-12-22T22:32+00:00",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "JP",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+     "title": "Insurance giant Sompo warns of breach exposing 27.6 million records"
+    }
+   ]
+  },
+  {
+   "id": "084bd074643d",
+   "date": "2026-12-22T21:25+00:00",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Telecom",
+    "Technology"
+   ],
+   "regions": [
+    {
+     "code": "AU",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+     "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data"
+    }
+   ]
+  },
   {
    "id": "b0131a4859cc",
    "date": "2026-12-22T17:42+00:00",
@@ -525,7 +578,8 @@
     "Data breach"
    ],
    "sectors": [
-    "Financial services"
+    "Financial services",
+    "Retail"
    ],
    "regions": [
     {
@@ -538,6 +592,11 @@
      "name": "SecurityWeek",
      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+     "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach"
     }
    ]
   },
