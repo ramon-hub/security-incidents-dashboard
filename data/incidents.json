@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:42+00:00",
+ "updated": "2026-12-24T01:29+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,54 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "bbafc4e6bd92",
+   "date": "2026-12-23T21:25+00:00",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Financial services",
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+     "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "213f4ab6d70f",
+   "date": "2026-12-23T20:56+00:00",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "org": "Casio",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+     "title": "Casio says Yotpo breach exposed 1.35 million customer records"
+    }
+   ]
+  },
   {
    "id": "0754c253199f",
    "date": "2026-12-23T20:00+00:00",
