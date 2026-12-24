@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:30+00:00",
+ "updated": "2026-12-24T21:59+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,32 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "ffab61f442dd",
+   "date": "2026-12-24T20:35+00:00",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Healthcare"
+   ],
+   "regions": [
+    {
+     "code": "SG",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+     "title": "Singapore healthcare data breach impacts 1.1 million people"
+    }
+   ]
+  },
   {
    "id": "0bdc250ceaea",
    "date": "2026-12-24T14:00+00:00",
