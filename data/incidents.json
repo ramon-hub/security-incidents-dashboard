@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:29+00:00",
+ "updated": "2026-12-24T08:52+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,27 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "a067071513ef",
+   "date": "2026-12-24T07:34+00:00",
+   "title": "Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners",
+   "url": "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners?channel=rss",
+   "org": "Oldenzaal",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners?channel=rss",
+     "title": "Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners"
+    }
+   ]
+  },
   {
    "id": "bbafc4e6bd92",
    "date": "2026-12-23T21:25+00:00",
