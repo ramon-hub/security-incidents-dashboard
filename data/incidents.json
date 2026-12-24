@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:52+00:00",
+ "updated": "2026-12-24T16:30+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,91 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "0bdc250ceaea",
+   "date": "2026-12-24T14:00+00:00",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "org": "KFC Japan",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [
+    {
+     "code": "JP",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers"
+    }
+   ]
+  },
+  {
+   "id": "4586c4d4f4e2",
+   "date": "2026-12-24T12:19+00:00",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "org": "ScyllaDB Cloud",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
+    }
+   ]
+  },
+  {
+   "id": "729ed1fa975b",
+   "date": "2026-12-24T10:37+00:00",
+   "title": "MoneyGram schikt datalek veroorzaakt door social engineering van helpdesk",
+   "url": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
+     "title": "MoneyGram schikt datalek veroorzaakt door social engineering van helpdesk"
+    }
+   ]
+  },
+  {
+   "id": "2196d727698a",
+   "date": "2026-12-24T09:35+00:00",
+   "title": "Data 4,6 miljoen klanten Stanley Black & Decker gelekt op internet",
+   "url": "https://www.security.nl/posting/967343/Data+4%2C6+miljoen+klanten+Stanley+Black+%26+Decker+gelekt+op+internet?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967343/Data+4%2C6+miljoen+klanten+Stanley+Black+%26+Decker+gelekt+op+internet?channel=rss",
+     "title": "Data 4,6 miljoen klanten Stanley Black & Decker gelekt op internet"
+    }
+   ]
+  },
   {
    "id": "a067071513ef",
    "date": "2026-12-24T07:34+00:00",
