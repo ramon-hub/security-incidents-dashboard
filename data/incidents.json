@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:34+00:00",
+ "updated": "2026-12-25T22:56+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,25 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "89c144aa7398",
+   "date": "2026-12-25T17:19+00:00",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds"
+    }
+   ]
+  },
   {
    "id": "352d4106f9cb",
    "date": "2026-12-25T06:09+00:00",
