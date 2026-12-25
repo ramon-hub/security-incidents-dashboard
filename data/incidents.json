@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:59+00:00",
+ "updated": "2026-12-25T10:34+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,25 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "352d4106f9cb",
+   "date": "2026-12-25T06:09+00:00",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+    }
+   ]
+  },
   {
    "id": "ffab61f442dd",
    "date": "2026-12-24T20:35+00:00",
