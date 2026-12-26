@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:00+00:00",
+ "updated": "2026-12-26T16:26+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,27 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "f807845d4640",
+   "date": "2026-12-26T13:50+00:00",
+   "title": "Achmea, Menzis en DELA waarschuwen 350.000 klanten voor datalek",
+   "url": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+     "title": "Achmea, Menzis en DELA waarschuwen 350.000 klanten voor datalek"
+    }
+   ]
+  },
   {
    "id": "b9394972bca7",
    "date": "2026-12-26T08:47+00:00",
@@ -1219,6 +1240,11 @@
      "name": "Security.nl",
      "url": "https://www.security.nl/posting/966983/Coinbase+meldt+datalek+met+identiteitsbewijzen+van+gebruikers?channel=rss",
      "title": "Coinbase meldt datalek met identiteitsbewijzen van gebruikers"
+    },
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967507/Coinbase+meldt+diefstal+van+%27corporate+cash%27+via+bug+in+platform?channel=rss",
+     "title": "Coinbase meldt diefstal van 'corporate cash' via bug in platform"
     }
    ]
   },
