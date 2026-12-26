@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:56+00:00",
+ "updated": "2026-12-26T10:00+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,59 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "b9394972bca7",
+   "date": "2026-12-26T08:47+00:00",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "org": "Nexi",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "IT",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs"
+    }
+   ]
+  },
+  {
+   "id": "90da9cebf1c7",
+   "date": "2026-12-26T06:46+00:00",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services",
+    "Retail"
+   ],
+   "regions": [
+    {
+     "code": "AU",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data"
+    }
+   ]
+  },
   {
    "id": "89c144aa7398",
    "date": "2026-12-25T17:19+00:00",
