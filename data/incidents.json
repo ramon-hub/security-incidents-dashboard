@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:54+00:00",
+ "updated": "2026-12-27T19:48+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,58 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "7159ae83f9f0",
+   "date": "2026-12-27T16:40+00:00",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "org": "Vodafone",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "UK",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "title": "Vodafone data breach exposes banking details of some UK customers"
+    }
+   ]
+  },
+  {
+   "id": "5b681e89c940",
+   "date": "2026-12-27T15:37+00:00",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "org": "Rogers",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "regions": [
+    {
+     "code": "CA",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+     "title": "Rogers warns of data breach impacting internet and TV customers"
+    }
+   ]
+  },
   {
    "id": "ada30f1d438a",
    "date": "2026-12-26T16:49+00:00",
