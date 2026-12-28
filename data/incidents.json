@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:36+00:00",
+ "updated": "2026-12-28T17:50+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,314 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "cc794371447f",
+   "date": "2026-12-28T17:15+00:00",
+   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [
+    {
+     "code": "DE",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+     "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
+    }
+   ]
+  },
+  {
+   "id": "d9a283849d38",
+   "date": "2026-12-28T16:45+00:00",
+   "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+   "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+   "org": "Coinbase",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+     "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day"
+    }
+   ]
+  },
+  {
+   "id": "9a1e48027e23",
+   "date": "2026-12-28T16:27+00:00",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+     "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget"
+    }
+   ]
+  },
+  {
+   "id": "9b7b9b9f1b1d",
+   "date": "2026-12-28T16:09+00:00",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+     "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation"
+    }
+   ]
+  },
+  {
+   "id": "777d214dbed7",
+   "date": "2026-12-28T14:45+00:00",
+   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "FR",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+     "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "1b31355d5490",
+   "date": "2026-12-28T13:00+00:00",
+   "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
+   "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+   "org": "Krakow",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Financial services",
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "PL",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+     "title": "Cyberattack on Krakow disrupts parking payments, municipal services"
+    }
+   ]
+  },
+  {
+   "id": "f712e7cbb619",
+   "date": "2026-12-28T12:31+00:00",
+   "title": "Canada ziet run op contant geld na waarschuwing over cyberaanvallen",
+   "url": "https://www.security.nl/posting/967650/Canada+ziet+run+op+contant+geld+na+waarschuwing+over+cyberaanvallen?channel=rss",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "CA",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967650/Canada+ziet+run+op+contant+geld+na+waarschuwing+over+cyberaanvallen?channel=rss",
+     "title": "Canada ziet run op contant geld na waarschuwing over cyberaanvallen"
+    }
+   ]
+  },
+  {
+   "id": "c16969f7c5b6",
+   "date": "2026-12-28T12:23+00:00",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+     "title": "Academic publishing giant Springer Nature hit by cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "9f189192657b",
+   "date": "2026-12-28T12:15+00:00",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "org": "Mistral AI",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "FR",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "title": "Mistral AI discloses breach, asks users to rotate credentials"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+     "title": "Mistral AI Discloses Security Breach Affecting Vibe Users"
+    }
+   ]
+  },
+  {
+   "id": "68a57e479b32",
+   "date": "2026-12-28T12:13+00:00",
+   "title": "Bastion Hotels getroffen door datalek: paspoortnummers gasten gestolen",
+   "url": "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen?channel=rss",
+   "org": "Bastion Hotels",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen?channel=rss",
+     "title": "Bastion Hotels getroffen door datalek: paspoortnummers gasten gestolen"
+    }
+   ]
+  },
+  {
+   "id": "d95980e376c1",
+   "date": "2026-12-28T09:57+00:00",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "org": "Telecommunications Company Vodafone",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "regions": [
+    {
+     "code": "UK",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+     "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "c15e472621d7",
+   "date": "2026-12-28T09:04+00:00",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "org": "Blackboard",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector",
+    "Education"
+   ],
+   "regions": [
+    {
+     "code": "EU",
+     "group": "Europe"
+    },
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+     "title": "Blackboard Breach Triggers Global Learning Platform Outage"
+    }
+   ]
+  },
+  {
+   "id": "88ab9ebcc70d",
+   "date": "2026-12-28T07:04+00:00",
+   "title": "Onderwijsplatform Blackboard wereldwijd offline wegens cyberaanval",
+   "url": "https://www.security.nl/posting/967595/Onderwijsplatform+Blackboard+wereldwijd+offline+wegens+cyberaanval?channel=rss",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Education"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967595/Onderwijsplatform+Blackboard+wereldwijd+offline+wegens+cyberaanval?channel=rss",
+     "title": "Onderwijsplatform Blackboard wereldwijd offline wegens cyberaanval"
+    }
+   ]
+  },
   {
    "id": "92107bb764cf",
    "date": "2026-12-28T05:41+00:00",
