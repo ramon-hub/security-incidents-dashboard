@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:48+00:00",
+ "updated": "2026-12-28T06:36+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,59 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "92107bb764cf",
+   "date": "2026-12-28T05:41+00:00",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "org": "Canadian Telecom Giant Rogers",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Retail",
+    "Telecom"
+   ],
+   "regions": [
+    {
+     "code": "CA",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+     "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026"
+    }
+   ]
+  },
+  {
+   "id": "b8ecf05da1d9",
+   "date": "2026-12-28T04:34+00:00",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "org": "Intruder",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [
+    {
+     "code": "FR",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
+    }
+   ]
+  },
   {
    "id": "7159ae83f9f0",
    "date": "2026-12-27T16:40+00:00",
