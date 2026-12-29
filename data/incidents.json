@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:37+00:00",
+ "updated": "2026-12-29T18:02+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,211 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "f6d0bd6af9b2",
+   "date": "2026-12-29T16:45+00:00",
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Education",
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/starlink-hack-vienna-students",
+     "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty"
+    }
+   ]
+  },
+  {
+   "id": "739dd3f2351d",
+   "date": "2026-12-29T16:32+00:00",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+     "title": "Wyoming declares state of emergency after flood of cyberattacks"
+    }
+   ]
+  },
+  {
+   "id": "903977a987c1",
+   "date": "2026-12-29T16:32+00:00",
+   "title": "Datalek Visma Cash raakt salarisgegevens van Nederlanders",
+   "url": "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders?channel=rss",
+   "org": "Visma Cash",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "NL",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders?channel=rss",
+     "title": "Datalek Visma Cash raakt salarisgegevens van Nederlanders"
+    }
+   ]
+  },
+  {
+   "id": "3cefd144deb0",
+   "date": "2026-12-29T14:39+00:00",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "org": "Google",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+    },
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen?channel=rss",
+     "title": "Google getroffen door hack: code Gemini AI-modellen gestolen"
+    }
+   ]
+  },
+  {
+   "id": "2c91eb7e3b65",
+   "date": "2026-12-29T13:27+00:00",
+   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+   "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Healthcare",
+    "Transport & logistics"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+     "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach"
+    }
+   ]
+  },
+  {
+   "id": "d7c09a614568",
+   "date": "2026-12-29T12:28+00:00",
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "org": "Red Hat",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+     "title": "Red Hat takes Ansible Galaxy offline following security breach"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+     "title": "Red Hat Investigating Ansible Galaxy Hack"
+    }
+   ]
+  },
+  {
+   "id": "ea9624dfc57a",
+   "date": "2026-12-29T12:24+00:00",
+   "title": "Gestolen gegevens van leden Belgische politieke partij MR online gelekt",
+   "url": "https://www.security.nl/posting/967811/Gestolen+gegevens+van+leden+Belgische+politieke+partij+MR+online+gelekt?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "BE",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967811/Gestolen+gegevens+van+leden+Belgische+politieke+partij+MR+online+gelekt?channel=rss",
+     "title": "Gestolen gegevens van leden Belgische politieke partij MR online gelekt"
+    }
+   ]
+  },
+  {
+   "id": "151ac202b4a4",
+   "date": "2026-12-29T10:50+00:00",
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "org": "Citrix Cloud Service",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+     "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability"
+    }
+   ]
+  },
   {
    "id": "4d9908f3ea52",
    "date": "2026-12-29T08:22+00:00",
@@ -79,7 +284,8 @@
    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
    "org": "Citrix",
    "types": [
-    "Data breach"
+    "Data breach",
+    "Cyberattack"
    ],
    "sectors": [
     "Technology",
@@ -96,6 +302,16 @@
      "name": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+     "title": "Citrix says breach exposed customers’ device management credentials"
+    },
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen?channel=rss",
+     "title": "Citrix gehackt via Apache-lek, gevoelige gegevens van klanten gestolen"
     }
    ]
   },
