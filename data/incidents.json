@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:55+00:00",
+ "updated": "2026-12-29T09:37+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,101 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "4d9908f3ea52",
+   "date": "2026-12-29T08:22+00:00",
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Manufacturing"
+   ],
+   "regions": [
+    {
+     "code": "DE",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+     "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "c9f91b395dcc",
+   "date": "2026-12-29T04:07+00:00",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "org": "Lantern VPN",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+     "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One"
+    }
+   ]
+  },
+  {
+   "id": "524da6f3b0aa",
+   "date": "2026-12-29T03:48+00:00",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "org": "Citrix",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology",
+    "Retail"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+     "title": "Citrix discloses breach, urges customers to rotate credentials"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation"
+    }
+   ]
+  },
+  {
+   "id": "b6e534469736",
+   "date": "2026-12-29T03:17+00:00",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+     "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens"
+    }
+   ]
+  },
   {
    "id": "d98d15f21a0a",
    "date": "2026-12-28T22:51+00:00",
