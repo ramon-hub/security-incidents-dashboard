@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:02+00:00",
+ "updated": "2026-12-29T23:39+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,33 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "0a99f45f0242",
+   "date": "2026-12-29T21:19+00:00",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Public sector",
+    "Technology"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+     "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions"
+    }
+   ]
+  },
   {
    "id": "f6d0bd6af9b2",
    "date": "2026-12-29T16:45+00:00",
