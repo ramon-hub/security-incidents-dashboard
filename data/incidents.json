@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:11+00:00",
+ "updated": "2026-12-30T21:25+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,108 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "a0d692c8718f",
+   "date": "2026-12-30T19:55+00:00",
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+     "title": "Rhode Island cancels New Year court dates after cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "11bc0e57f996",
+   "date": "2026-12-30T18:30+00:00",
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "regions": [
+    {
+     "code": "SG",
+     "group": "Asia-Pacific"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+     "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand"
+    }
+   ]
+  },
+  {
+   "id": "de23e5132232",
+   "date": "2026-12-30T16:22+00:00",
+   "title": "Datalek skigigant Vail Resorts raakt gegevens van 8,9 miljoen klanten",
+   "url": "https://www.security.nl/posting/968067/Datalek+skigigant+Vail+Resorts+raakt+gegevens+van+8%2C9+miljoen+klanten?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "CH",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968067/Datalek+skigigant+Vail+Resorts+raakt+gegevens+van+8%2C9+miljoen+klanten?channel=rss",
+     "title": "Datalek skigigant Vail Resorts raakt gegevens van 8,9 miljoen klanten"
+    }
+   ]
+  },
+  {
+   "id": "683329867606",
+   "date": "2026-12-30T15:58+00:00",
+   "title": "NCSC verwacht grootschalige cyberaanvallen, geeft beveiligingstips",
+   "url": "https://www.security.nl/posting/968050/NCSC+verwacht+grootschalige+cyberaanvallen%2C+geeft+beveiligingstips?channel=rss",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Financial services"
+   ],
+   "regions": [
+    {
+     "code": "NL",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968050/NCSC+verwacht+grootschalige+cyberaanvallen%2C+geeft+beveiligingstips?channel=rss",
+     "title": "NCSC verwacht grootschalige cyberaanvallen, geeft beveiligingstips"
+    }
+   ]
+  },
   {
    "id": "2508678e311d",
    "date": "2026-12-30T13:15+00:00",
