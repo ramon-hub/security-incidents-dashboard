@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:29+00:00",
+ "updated": "2026-12-30T15:11+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,155 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "2508678e311d",
+   "date": "2026-12-30T13:15+00:00",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "org": "Slovakia",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/slovakia-cyberattack-government-office",
+     "title": "Slovakia confirms cyberattack on government systems"
+    }
+   ]
+  },
+  {
+   "id": "74686739578c",
+   "date": "2026-12-30T13:00+00:00",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+     "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign"
+    }
+   ]
+  },
+  {
+   "id": "fc214104e231",
+   "date": "2026-12-30T12:44+00:00",
+   "title": "Efteling getroffen door datalek, persoonsgegevens bezoekers gestolen",
+   "url": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
+   "org": "Efteling",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
+     "title": "Efteling getroffen door datalek, persoonsgegevens bezoekers gestolen"
+    }
+   ]
+  },
+  {
+   "id": "1f9dbd873b93",
+   "date": "2026-12-30T11:42+00:00",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+     "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions"
+    }
+   ]
+  },
+  {
+   "id": "c18812520dbe",
+   "date": "2026-12-30T11:28+00:00",
+   "title": "Tilburg haalt dienstverlening deels offline wegens risico op cyberaanvallen",
+   "url": "https://www.security.nl/posting/967980/Tilburg+haalt+dienstverlening+deels+offline+wegens+risico+op+cyberaanvallen?channel=rss",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/967980/Tilburg+haalt+dienstverlening+deels+offline+wegens+risico+op+cyberaanvallen?channel=rss",
+     "title": "Tilburg haalt dienstverlening deels offline wegens risico op cyberaanvallen"
+    }
+   ]
+  },
+  {
+   "id": "dcb2e3b1a51e",
+   "date": "2026-12-30T09:06+00:00",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Healthcare",
+    "Financial services"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+     "title": "Oscar Health Data Breaches Impact 8.1 Million People"
+    }
+   ]
+  },
+  {
+   "id": "984e0f749f6f",
+   "date": "2026-12-30T07:23+00:00",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+     "title": "ezTaxReturn Data Breach Impacts 2.6 Million People"
+    }
+   ]
+  },
   {
    "id": "0def7276f830",
    "date": "2026-12-30T05:18+00:00",
@@ -70,6 +219,11 @@
      "name": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+     "title": "Apache Software Foundation discloses breach, resets credentials"
     }
    ]
   },
@@ -525,6 +679,11 @@
      "name": "The Record",
      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+     "title": "Coinbase says Christmas Day hack didn't affect customer funds"
     }
    ]
   },
