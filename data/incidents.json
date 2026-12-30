@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:39+00:00",
+ "updated": "2026-12-30T06:29+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,54 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "0def7276f830",
+   "date": "2026-12-30T05:18+00:00",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
+    }
+   ]
+  },
+  {
+   "id": "00f96adf4335",
+   "date": "2026-12-30T02:38+00:00",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "org": "Apache Software Foundation",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Retail",
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials"
+    }
+   ]
+  },
   {
    "id": "0a99f45f0242",
    "date": "2026-12-29T21:19+00:00",
