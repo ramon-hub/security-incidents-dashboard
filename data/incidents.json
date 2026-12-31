@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:56+00:00",
+ "updated": "2026-12-31T18:46+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,157 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "8270ffa0d3ea",
+   "date": "2026-12-31T16:14+00:00",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "org": "Anthropic",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+     "title": "Anthropic confirms failed cyberattacks amid Google AI breach"
+    }
+   ]
+  },
+  {
+   "id": "278b500f7ddd",
+   "date": "2026-12-31T15:49+00:00",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "org": "Vail Resorts",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+     "title": "Vail Resorts data breach exposed personal info of 8.9 million guests"
+    }
+   ]
+  },
+  {
+   "id": "96396d344e9c",
+   "date": "2026-12-31T15:17+00:00",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "org": "ZeroTier",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Telecom"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+     "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks"
+    }
+   ]
+  },
+  {
+   "id": "59d1c9ef5fba",
+   "date": "2026-12-31T14:45+00:00",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "org": "Zoho",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+     "title": "Zoho confirms data breach after hackers compromise employee accounts"
+    }
+   ]
+  },
+  {
+   "id": "d5f6fd2bba18",
+   "date": "2026-12-31T14:37+00:00",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Retail"
+   ],
+   "regions": [
+    {
+     "code": "IT",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+     "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand"
+    }
+   ]
+  },
+  {
+   "id": "0cf2e8253557",
+   "date": "2026-12-31T13:45+00:00",
+   "title": "Odido opnieuw getroffen door datalek na hack van sollicitatiesysteem",
+   "url": "https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem?channel=rss",
+     "title": "Odido opnieuw getroffen door datalek na hack van sollicitatiesysteem"
+    }
+   ]
+  },
+  {
+   "id": "d16b2ade6a70",
+   "date": "2026-12-31T13:15+00:00",
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "url": "https://therecord.media/spain-football-rfef-cyberattack",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Gaming & media"
+   ],
+   "regions": [
+    {
+     "code": "ES",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/spain-football-rfef-cyberattack",
+     "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window"
+    }
+   ]
+  },
   {
    "id": "e539d5c89f97",
    "date": "2026-12-31T10:11+00:00",
@@ -66,6 +217,11 @@
      "name": "Security.nl",
      "url": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+stolen%27?channel=rss",
      "title": "Franse minister meldt hack van rijbewijzensysteem: 'Geen gegevens stolen'"
+    },
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+gestolen%27?channel=rss",
+     "title": "Franse minister meldt hack van rijbewijzensysteem: 'Geen gegevens gestolen'"
     }
    ]
   },
