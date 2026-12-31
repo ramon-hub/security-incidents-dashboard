@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:25+00:00",
+ "updated": "2026-12-31T10:56+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,135 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "e539d5c89f97",
+   "date": "2026-12-31T10:11+00:00",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+     "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack"
+    }
+   ]
+  },
+  {
+   "id": "0f4dba439173",
+   "date": "2026-12-31T09:41+00:00",
+   "title": "Franse minister meldt hack van rijbewijzensysteem: 'Geen gegevens stolen'",
+   "url": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+stolen%27?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [
+    {
+     "code": "FR",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+stolen%27?channel=rss",
+     "title": "Franse minister meldt hack van rijbewijzensysteem: 'Geen gegevens stolen'"
+    }
+   ]
+  },
+  {
+   "id": "e18599940cbb",
+   "date": "2026-12-31T08:51+00:00",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "org": "Anthropic Also Faced",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
+    }
+   ]
+  },
+  {
+   "id": "7602e17b32ef",
+   "date": "2026-12-31T08:35+00:00",
+   "title": "Datalek Goudwisselkantoor raakt gegevens van tienduizenden klanten",
+   "url": "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten?channel=rss",
+   "org": "Goudwisselkantoor",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten?channel=rss",
+     "title": "Datalek Goudwisselkantoor raakt gegevens van tienduizenden klanten"
+    }
+   ]
+  },
+  {
+   "id": "d78735e43b5f",
+   "date": "2026-12-31T08:12+00:00",
+   "title": "NS waarschuwt tienduizenden sollicitanten voor datalek",
+   "url": "https://www.security.nl/posting/968129/NS+waarschuwt+tienduizenden+sollicitanten+voor+datalek?channel=rss",
+   "org": "NS",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968129/NS+waarschuwt+tienduizenden+sollicitanten+voor+datalek?channel=rss",
+     "title": "NS waarschuwt tienduizenden sollicitanten voor datalek"
+    }
+   ]
+  },
+  {
+   "id": "419584889c10",
+   "date": "2026-12-31T00:00+00:00",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [
+    "Financial services",
+    "Public sector"
+   ],
+   "regions": [
+    {
+     "code": "EU",
+     "group": "Europe"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "title": "European banks shut off online services as cyberattacks surge"
+    }
+   ]
+  },
   {
    "id": "a0d692c8718f",
    "date": "2026-12-30T19:55+00:00",
