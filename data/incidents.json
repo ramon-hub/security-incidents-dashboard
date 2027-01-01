@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:21+00:00",
+ "updated": "2027-01-01T17:25+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,87 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "639d5646de2a",
+   "date": "2027-01-01T13:31+00:00",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+     "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies"
+    }
+   ]
+  },
+  {
+   "id": "90eb99858eda",
+   "date": "2027-01-01T11:20+00:00",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+     "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
+    }
+   ]
+  },
+  {
+   "id": "a234261d9baa",
+   "date": "2027-01-01T09:09+00:00",
+   "title": "Politie getroffen door datalek, stopt tijdelijk met verwerken van sollicitaties",
+   "url": "https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties?channel=rss",
+   "org": "Politie",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Public sector"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties?channel=rss",
+     "title": "Politie getroffen door datalek, stopt tijdelijk met verwerken van sollicitaties"
+    }
+   ]
+  },
+  {
+   "id": "889aaa5bb362",
+   "date": "2027-01-01T08:59+00:00",
+   "title": "AP ziet aantal gemelde datalekken door cyberaanvallen verdubbelen naar 5.000",
+   "url": "https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000?channel=rss",
+   "org": "",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "Security.nl",
+     "url": "https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000?channel=rss",
+     "title": "AP ziet aantal gemelde datalekken door cyberaanvallen verdubbelen naar 5.000"
+    }
+   ]
+  },
   {
    "id": "e11e4fb4ad53",
    "date": "2027-01-01T07:02+00:00",
