@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:46+00:00",
+ "updated": "2027-01-01T00:37+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -686,6 +686,11 @@
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
      "title": "Wyoming declares state of emergency after flood of cyberattacks"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+     "title": "Virginia declares state of emergency over escalating AI cyberattacks"
     }
    ]
   },
