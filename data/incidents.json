@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:37+00:00",
+ "updated": "2027-01-01T08:21+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,73 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "e11e4fb4ad53",
+   "date": "2027-01-01T07:02+00:00",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "org": "Foxit",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
+    }
+   ]
+  },
+  {
+   "id": "2d88ff376e3e",
+   "date": "2027-01-01T06:54+00:00",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "org": "Zapier",
+   "types": [
+    "Data breach",
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+     "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
+    }
+   ]
+  },
+  {
+   "id": "888326b900ea",
+   "date": "2027-01-01T02:03+00:00",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "org": "",
+   "types": [
+    "Data breach"
+   ],
+   "sectors": [
+    "Technology"
+   ],
+   "regions": [
+    {
+     "code": "US",
+     "group": "North America"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+     "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories"
+    }
+   ]
+  },
   {
    "id": "8270ffa0d3ea",
    "date": "2026-12-31T16:14+00:00",
