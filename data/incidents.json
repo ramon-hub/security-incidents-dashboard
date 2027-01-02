@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:25+00:00",
+ "updated": "2027-01-02T06:18+00:00",
  "keep_days": 120,
  "sources": [
   {
@@ -25,6 +25,25 @@
  ],
  "failed_sources": [],
  "items": [
+  {
+   "id": "6f107b622ae4",
+   "date": "2027-01-02T01:52+00:00",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "org": "",
+   "types": [
+    "Cyberattack"
+   ],
+   "sectors": [],
+   "regions": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+     "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction"
+    }
+   ]
+  },
   {
    "id": "639d5646de2a",
    "date": "2027-01-01T13:31+00:00",
